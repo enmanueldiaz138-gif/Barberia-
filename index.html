@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barbería Carril</title>
+<meta name="claude:search" content="Página de Barbería Carril, en Galapa, con servicios, barberos, opiniones, ubicación y un formulario para pedir cita por WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2ede4;--card:#faf7f0;--tx:#161513;--line:#d4ccbd;--red:#c84628;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#161513;--card:#252320;--tx:#f2ede4;--line:#45413a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#161513;--card:#252320;--tx:#f2ede4;--line:#45413a;color-scheme:dark}
+*{box-sizing:inherit;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:16px/1.55 'DM Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;line-height:1}
+h1{font-size:clamp(3.4rem,15vw,8rem)}h2{font-size:clamp(2.4rem,9vw,4.5rem);margin-bottom:20px}h3{font-size:1.5rem}
+nav{position:sticky;top:env(safe-area-inset-top,0);z-index:9;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;justify-content:space-between;align-items:center}
+section{padding:52px 16px;max-width:1000px;margin:auto}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;padding:12px 20px;font:700 1rem 'DM Sans',sans-serif;text-decoration:none;cursor:pointer}
+.stripes{height:14px;background:repeating-linear-gradient(-45deg,#c84628 0 10px,#f2ede4 10px 20px,#1d1b19 20px 30px,#f2ede4 30px 40px)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);padding:18px}
+.price{color:var(--red);font:1.6rem Anton,Impact,sans-serif}
+ul{padding-left:18px;margin:8px 0}
+label{display:block;font-weight:700;margin-top:12px}
+input,select,textarea{width:100%;padding:11px;font:inherit;background:var(--bg);color:var(--tx);border:1px solid var(--line)}
+a{color:var(--red)}
+nav{backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 78%,transparent)}
+.btn{border-radius:99px;box-shadow:0 8px 24px #c8462855;transition:transform .2s}.btn:hover,.btn:active{transform:translateY(-3px)}
+.stripes{height:10px;background-size:auto;animation:poste 3s linear infinite;background:repeating-linear-gradient(-45deg,#c84628 0 10px,#f2ede4 10px 20px,#1d1b19 20px 30px,#f2ede4 30px 40px) 0 0/56.57px 100%}
+@keyframes poste{to{background-position:56.57px 0}}
+.hero{max-width:none;min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:60px max(20px,calc(50% - 480px));color:#f2ede4;background:radial-gradient(circle at 85% 15%,#c8462877,transparent 55%),radial-gradient(circle at 0 100%,#2e6b4566,transparent 50%),#121110}
+.hero h1 span{color:transparent;-webkit-text-stroke:2px #f2ede4}
+.tag{border:1px solid #f2ede455;border-radius:99px;padding:6px 14px;font-size:.85rem;margin-bottom:22px}
+.cinta{overflow:hidden;white-space:nowrap;background:var(--red);color:#fff;font:1.3rem Anton,Impact,sans-serif;padding:12px 0;text-transform:uppercase}
+.cinta div{display:inline-block;animation:corre 18s linear infinite}@keyframes corre{to{transform:translateX(-50%)}}
+.card{border-radius:22px;box-shadow:0 10px 30px #0000000f;transition:transform .25s,border-color .25s}
+.grid .card:hover{transform:translateY(-6px);border-color:var(--red)}
+.price{display:inline-block;margin-top:8px}
+.ini{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#c84628,#2e6b45);color:#fff;font:1.8rem Anton,Impact,sans-serif;margin-bottom:12px}
+input,select,textarea{border-radius:12px;margin-top:4px}
+h2::after{content:"";display:block;width:56px;height:5px;border-radius:9px;background:var(--red);margin-top:12px}
+@supports(animation-timeline:view()){.card,h2{animation:sube linear both;animation-timeline:view();animation-range:entry 0% entry 40%}}
+@keyframes sube{from{opacity:0;translate:0 30px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><h3>Carril</h3><a class="btn" href="#cita">Pedir cita</a></nav>
+<div class="stripes"></div>
+<section class="hero"><p class="tag">💈 Barbería de barrio, pulso de autor · Galapa</p><h1>Tu barbero.<br><span>Tu hora.</span></h1><p style="margin:18px 0 26px">Lun–Sáb 10–20 h · Dom 10–15 h</p><a class="btn" href="#cita">Reservar ahora →</a></section>
+<div class="cinta" aria-hidden="true"><div>Corte ✂ Barba ✂ Navaja ✂ Toalla caliente ✂ Fade ✂ Corte ✂ Barba ✂ Navaja ✂ Toalla caliente ✂ Fade ✂ </div></div>
+<section><h2>Servicios</h2><div class="grid" id="servicios"></div></section>
+<section><h2>Cuatro manos, un mismo pulso</h2><div class="grid" id="barberos"></div></section>
+<section id="cita"><h2>Pide tu cita</h2>
+<form class="card" id="f">
+<label for="n">Nombre</label><input id="n" required>
+<label for="s">Servicio</label><select id="s"></select>
+<label for="b">Barbero</label><select id="b"></select>
+<label for="c">Tipo de corte</label><select id="c"></select>
+<label for="d">Día</label><input type="date" id="d" required>
+<label for="h">Hora de llegada</label><select id="h" required></select>
+<label for="o">Notas</label><textarea id="o" rows="2"></textarea>
+<p style="margin:14px 0" id="res"></p>
+<button class="btn">Preparar mensaje</button>
+<p id="out" style="margin-top:14px" aria-live="polite"></p>
+</form></section>
+<section><h2>Vienen y vuelven cada mes</h2><div class="grid" id="opiniones"></div></section>
+<section><h2>Como en casa</h2><div class="card"><p><b>Cra. 6 # 45-20</b><br>Villa Olímpica, Galapa, Colombia<br>A 5 min de la plaza de Galapa · Ruta de bus Cra. 8</p><p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=Cra.+6+%2345-20+Villa+Ol%C3%ADmpica+Galapa+Colombia" target="_blank" rel="noopener">Ver en el mapa</a><br>WhatsApp: <a href="https://wa.me/573005430262" target="_blank" rel="noopener">+57 300 543 0262</a><br>Instagram: @carril.galapa<br>hola@carrilbarberia.co</p></div></section>
+<div class="stripes"></div>
+<section><p>© Barbería Carril · Galapa</p></section>
+<script>
+const S=[["Corte Carril",26,40,"Tijera, máquina y peinado final",["Asesoría de estilo","Corte a tijera y/o máquina","Lavado y peinado"]],
+["Corte + Ritual de barba",38,70,"Corte y barba a navaja con toalla caliente",["Todo el Corte Carril","Barba a navaja y perfilado","Doble toalla caliente y bálsamo"]],
+["Ritual de barba",20,30,"Navaja clásica, toalla caliente y bálsamo",["Estudio de forma","Toalla caliente y espuma","Navaja y bálsamo"]],
+["Arreglo express",0,20,"Contornos, nuca y patillas al día",["Contornos a navaja","Nuca y patillas","Peinado rápido"]]];
+// nombre, rol, descripción, descanso (0=domingo), apertura y cierre en minutos
+const B=[["Mateo Vidal","Fundador · Tijera y clásicos","Doce años peinando Galapa: tijera sobre peine y barbas con carácter.",4,600,1170],
+["Adrián Serra","Barbero senior · Fades y textura","Degradados milimétricos y textura que crece bien.",1,600,1200],
+["Leo Navarro","Estilista · Tijera creativa","Melena con movimiento y cortes fáciles de peinar.",0,630,1200],
+["Nico Reyes","Barbero · Barba y navaja","Barbas densas, líneas limpias y toalla caliente.",2,660,1200]];
+const R=[["Daniel Ortega","Elegí la hora de Mateo en la web desde el tren, sin llamadas ni esperas."],["Álvaro Fuentes","Adrián entiende a la primera lo que le pides. Llevo un año reservando con él."],["Sergio Valdés","Ritual de barba antes de una boda: toalla caliente, cero prisa y puntualidad."],["Marcos de la Fuente","Leo me enseñó a peinar mi pelo ondulado en dos minutos."],["Iván Castellano","Vi un hueco con Nico a las 18:30 y a las 19:00 ya iba con la barba perfecta."],["Jorge Navas","Mover una cita fue más fácil que un mensaje."]];
+const $=i=>document.getElementById(i),money=v=>"$ "+v.toLocaleString("es-CO");
+$("servicios").innerHTML=S.map(x=>`<div class="card"><h3>${x[0]}</h3><p>${x[3]} · ${x[2]} min</p><ul>${x[4].map(i=>`<li>${i}</li>`).join("")}</ul><p class="price">${money(x[1])}</p></div>`).join("");
+$("barberos").innerHTML=B.map(x=>`<div class="card"><div class="ini">${x[0][0]}</div><h3>${x[0]}</h3><p><b>${x[1]}</b></p><p>${x[2]}</p></div>`).join("");
+$("opiniones").innerHTML=R.map(x=>`<div class="card"><p>★★★★★</p><p>“${x[1]}”</p><p><b>${x[0]}</b></p></div>`).join("");
+const opts=a=>a.map((t,i)=>`<option value="${i}">${t}</option>`).join("");
+$("s").innerHTML=opts(S.map(x=>x[0]));$("b").innerHTML=opts(B.map(x=>x[0]));
+$("c").innerHTML=["Tijera clásica","Fade / degradado","Máquina","Tijera + barba","Solo contornos","Otro / lo comento en notas"].map(t=>`<option>${t}</option>`).join("");
+const hoy=new Date(),iso=x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,"0")}-${String(x.getDate()).padStart(2,"0")}`;
+$("d").min=iso(hoy);$("d").value=iso(hoy);
+function horas(){
+const s=S[$("s").value],b=B[$("b").value],v=$("d").value;let h="";
+if(v){const day=new Date(v+"T12:00").getDay();
+if(day!==b[3]){const ini=day===0?600:b[4],fin=day===0?900:b[5],min=v===iso(new Date())?new Date().getHours()*60+new Date().getMinutes()+30:0;
+for(let m=ini;m+s[2]<=fin;m+=30)if(m>=min&&v>=iso(hoy))h+=`<option>${Math.floor(m/60)}:${String(m%60).padStart(2,"0")}</option>`;}}
+$("h").innerHTML=h||'<option value="">Sin horas ese día</option>';
+$("res").innerHTML=`<b>Precio: ${money(s[1])}</b>`;$("out").textContent="";}
+["s","b","d"].forEach(i=>$(i).onchange=horas);horas();
+$("f").oninput=e=>{if(!["s","b","d"].includes(e.target.id))$("out").textContent=""};
+$("f").onsubmit=e=>{e.preventDefault();
+const s=S[$("s").value];
+const t=`*Nueva cita*\nNombre: ${$("n").value}\nPedido: ${s[0]}\nPrecio: ${money(s[1])}\nCorte: ${$("c").value}\nBarbero: ${B[$("b").value][0]}\nDía: ${$("d").value}\nHora de llegada: ${$("h").value}\nNotas: ${$("o").value||"-"}`;
+$("out").innerHTML=`<a class="btn" target="_blank" rel="noopener" href="https://wa.me/573005430262?text=${encodeURIComponent(t)}">Enviar por WhatsApp</a><br>Si quieres mandar una foto o captura, adjúntala en el chat.`;};
+</script>
+</body>
+</html>
